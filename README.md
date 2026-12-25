@@ -22,5 +22,9 @@ This project was created as part of my learning journey in programming and Objec
 1. Make sure you have Python installed.
 2. Run the file ping_pong.py using the terminal or any Python IDE:
 
-`bash
+```bash
 python ping_pong.py
+```
+Controls
+Right paddle: Up and Down arrow keys
+Left paddle: W and S keys
