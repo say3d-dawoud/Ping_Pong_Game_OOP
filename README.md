@@ -1,5 +1,7 @@
 # 🏓 Ping Pong Game - Python OOP
 
+This was written in secondary school and is kept as-is.
+
 A simple Ping Pong game built using Python and the Turtle module.  
 This project was created as part of my learning journey in programming and Object-Oriented Programming (OOP).
 
